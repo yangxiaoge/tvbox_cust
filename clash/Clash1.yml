@@ -131,6 +131,540 @@ dns:
 proxies:
 - name: 其他 001
   type: vmess
+  network: tcp
+  server: 127.0.0.53
+  port: 80
+  uuid: 88888888-8888-8888-8888-888888888888
+  tls: false
+  alterId: 0
+  cipher: auto
+- name: 其他 002
+  type: vmess
+  network: tcp
+  server: 127.0.0.53
+  port: 81
+  uuid: 88888888-8888-8888-8888-888888888888
+  tls: false
+  alterId: 0
+  cipher: auto
+- name: 其他 003
+  type: vmess
+  network: tcp
+  server: 127.0.0.53
+  port: 82
+  uuid: 88888888-8888-8888-8888-888888888888
+  tls: false
+  alterId: 0
+  cipher: auto
+- name: 其他 004
+  type: vmess
+  network: tcp
+  server: 127.0.0.53
+  port: 83
+  uuid: 88888888-8888-8888-8888-888888888888
+  tls: false
+  alterId: 0
+  cipher: auto
+- name: 其他 005
+  type: vmess
+  network: tcp
+  server: 127.0.0.53
+  port: 84
+  uuid: 88888888-8888-8888-8888-888888888888
+  tls: false
+  alterId: 0
+  cipher: auto
+- name: 其他 006
+  type: vmess
+  network: tcp
+  server: 127.0.0.53
+  port: 85
+  uuid: 88888888-8888-8888-8888-888888888888
+  tls: false
+  alterId: 0
+  cipher: auto
+- name: 其他 007
+  type: vmess
+  network: tcp
+  server: 127.0.0.53
+  port: 86
+  uuid: 88888888-8888-8888-8888-888888888888
+  tls: false
+  alterId: 0
+  cipher: auto
+- name: 其他 008
+  type: vmess
+  network: tcp
+  server: 127.0.0.53
+  port: 87
+  uuid: 88888888-8888-8888-8888-888888888888
+  tls: false
+  alterId: 0
+  cipher: auto
+- name: 其他 009
+  type: vmess
+  network: tcp
+  server: 127.0.0.53
+  port: 88
+  uuid: 88888888-8888-8888-8888-888888888888
+  tls: false
+  alterId: 0
+  cipher: auto
+- name: 其他 010
+  type: vmess
+  network: tcp
+  server: 127.0.0.53
+  port: 89
+  uuid: 88888888-8888-8888-8888-888888888888
+  tls: false
+  alterId: 0
+  cipher: auto
+- name: 荷兰 001
+  type: vless
+  network: ws
+  server: 95.174.68.188
+  port: 14430
+  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
+  servername: 95.174.68.188
+  tls: false
+  ws-opts:
+    headers:
+      Host: 95.174.68.188
+    path: /vless
+- name: 德国 001
+  type: vless
+  network: ws
+  server: 84.235.244.108
+  port: 22573
+  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
+  servername: uae.unixzone.us
+  tls: false
+  ws-opts:
+    headers:
+      Host: uae.unixzone.us
+    path: /
+- name: 澳大利亚 001
+  type: vless
+  network: ws
+  server: 203.57.51.177
+  port: 8443
+  uuid: cc6d1712-d08a-4462-b468-772f3aa772d9
+  tls: false
+  ws-opts:
+    headers:
+      Host: 203.57.51.177
+    path: /
+- name: 美国 001
+  type: vless
+  network: ws
+  server: 104.18.109.147
+  port: 2052
+  uuid: c29d39bd-92a4-45db-bb61-56013998617c
+  tls: false
+  ws-opts:
+    headers:
+      Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
+    path: /Telegram-XV2ry2?ed=2048
+- name: 美国 002
+  type: vless
+  network: ws
+  server: ov-france1.09vpn.com
+  port: 80
+  uuid: 25f86cb1-2140-4085-abcb-c3a0ea7a4be0
+  servername: ov-france1.09vpn.com
+  tls: false
+  ws-opts:
+    headers:
+      Host: ov-france1.09vpn.com
+    path: /vless/
+- name: 美国 003
+  type: vless
+  network: ws
+  server: 168.110.215.172
+  port: 8443
+  uuid: 00f9eb23-97a7-45c2-84f5-2e977eb61a51
+  tls: false
+  ws-opts:
+    headers:
+      Host: 168.110.215.172
+    path: /
+- name: 瑞士 001
+  type: vless
+  network: grpc
+  server: 138.124.86.230
+  port: 48115
+  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
+  servername: 138-124-86-230.sslip.io
+  tls: true
+  client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: 138-124-86-230-sslip-io
+- name: 美国 004
+  type: vless
+  network: ws
+  server: 104.26.13.31
+  port: 8080
+  uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
+  servername: ip.sb
+  tls: false
+  ws-opts:
+    headers:
+      Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
+    path: /
+- name: 瑞典 001
+  type: vless
+  network: ws
+  server: 217.142.185.237
+  port: 2053
+  uuid: 5c03c190-b7e7-40ee-bdff-df71a1be8e29
+  tls: false
+  ws-opts:
+    headers:
+      Host: 217.142.185.237
+    path: /
+- name: 美国 005
+  type: vless
+  network: ws
+  server: www.garmin.com
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  servername: xx.jimobenpao.com
+  tls: true
+  client-fingerprint: chrome
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+    path: /
+- name: 英国 001
+  type: vless
+  network: ws
+  server: 213.35.126.38
+  port: 443
+  uuid: 9744a73b-359d-4524-818d-0935f015692c
+  tls: false
+  ws-opts:
+    headers:
+      Host: 213.35.126.38
+    path: /
+- name: 美国 006
+  type: vless
+  network: ws
+  server: www.getlucky.com
+  port: 443
+  uuid: 7b102311-43fd-4e8f-877e-8090623c101d
+  servername: vp60.cc.cd
+  tls: true
+  ws-opts:
+    headers:
+      Host: vp60.cc.cd
+    path: /Telegram🇨🇳+
+- name: 美国 007
+  type: vless
+  network: ws
+  server: aisplay.ais.co.th
+  port: 80
+  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
+  servername: aisplay.ais.co.th
+  tls: false
+  ws-opts:
+    headers:
+      Host: ds6fb3q8fg3nh.cloudfront.net
+    path: /put
+- name: 美国 008
+  type: vless
+  network: ws
+  server: 152.67.255.223
+  port: 443
+  uuid: 21c3e20d-f0e2-4d6c-b489-bc8801686fed
+  tls: false
+  ws-opts:
+    headers:
+      Host: 152.67.255.223
+    path: /
+- name: 美国 009
+  type: trojan
+  network: ws
+  server: www.wto.org
+  port: 8443
+  password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
+  skip-cert-verify: true
+  sni: jiangjc.pages.dev
+  ws-opts:
+    headers:
+      Host: jiangjc.pages.dev
+    path: /
+- name: 中国 001
+  type: trojan
+  network: tcp
+  server: zhilegelian444.bpca2026.top
+  port: 443
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  skip-cert-verify: true
+  udp: true
+  sni: zhilegelian444.bpca2026.top
+- name: 美国 010
+  type: trojan
+  network: tcp
+  server: 38.106.19.247
+  port: 22301
+  password: fa44af33-4a12-4967-838a-23cbf2c1b21f
+  skip-cert-verify: true
+  udp: true
+  sni: qwec35.sadmartini.com
+- name: 美国 011
+  type: vmess
+  network: tcp
+  server: 188.208.49.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  servername: xmfhlpy.com
+  tls: true
+  alterId: 0
+  cipher: auto
+- name: 德国 002
+  type: vless
+  network: ws
+  server: 37.120.188.7
+  port: 443
+  uuid: 64e6830d-b8f2-47bf-9cf2-3145daa7d4ff
+  udp: true
+  encryption: none
+  xudp: true
+  ws-opts:
+    early-data-header-name: Sec-WebSocket-Protocol
+    headers:
+      Host: 37.120.188.7
+      User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/62.0.3202.89 Safari/537.36
+    max-early-data: 2560
+    path: /
+- name: 英国 002
+  type: vmess
+  network: tcp
+  server: 82.153.62.44
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  alterId: 0
+  cipher: auto
+  xudp: true
+- name: 美国 012
+  type: vless
+  network: ws
+  server: imaginary-warren.video-streams.org
+  port: 443
+  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
+  servername: imaginary-warren.video-streams.org
+  tls: true
+  udp: true
+  client-fingerprint: chrome
+  ws-opts:
+    headers:
+      Host: imaginary-warren.video-streams.org
+    path: /ws
+- name: 伊朗 001
+  type: vmess
+  network: tcp
+  server: 151.244.213.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  cipher: auto
+- name: 伊朗 002
+  type: vmess
+  network: tcp
+  server: 151.244.213.35
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  cipher: auto
+- name: 伊朗 003
+  type: vmess
+  network: tcp
+  server: 151.242.31.170
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  cipher: auto
+- name: 美国 013
+  type: vmess
+  network: tcp
+  server: 64.204.147.251
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  cipher: auto
+- name: 美国 014
+  type: vmess
+  network: tcp
+  server: 64.204.147.89
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  cipher: auto
+- name: 伊朗 004
+  type: vmess
+  network: tcp
+  server: 151.242.31.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  cipher: auto
+- name: 伊朗 005
+  type: vmess
+  network: tcp
+  server: 151.247.78.62
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  cipher: auto
+- name: 新西兰 001
+  type: vmess
+  network: tcp
+  server: 202.50.253.69
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  cipher: auto
+- name: 伊朗 006
+  type: vmess
+  network: tcp
+  server: 151.242.20.26
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  cipher: auto
+- name: 美国 015
+  type: vmess
+  network: tcp
+  server: 64.204.147.161
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+  delay: 2240
+- name: 美国 016
+  type: vmess
+  network: tcp
+  server: mk33hz8-g01.jp03-j7-vm0.entry.fr0528.art
+  port: 21581
+  uuid: 91710d35-76ad-3513-bb14-4caddae68539
+  servername: mk33hz8-g01.jp03-j7-vm0.entry.fr0528.art
+  skip-cert-verify: true
+  tls: true
+  alterId: 1
+  cipher: auto
+  delay: 1431
+- name: 英国 003
+  type: vmess
+  network: ws
+  server: frankfurt.faforex.eu.org
+  port: 23451
+  uuid: dc2a661c-b3eb-4e39-8853-90a5f791e699
+  tls: false
+  udp: true
+  alterId: 0
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: us-new03.daluquan.top
+    path: /itdog?ed=2560
+- name: 美国 017
+  type: vmess
+  network: ws
+  server: shhh001.oraclenat.cc
+  port: 23451
+  uuid: b72474af-2e83-4a8e-a4da-bb370dc97074
+  tls: false
+  udp: true
+  alterId: 0
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: shhh001.oraclenat.cc
+    path: /
+- name: 美国 018
+  type: vmess
+  network: ws
+  server: visa.com
+  port: 443
+  uuid: 402d0617-2cc5-4f15-98b3-285e399abb70
+  tls: false
+  udp: true
+  alterId: 0
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: go.daluquan.top
+    path: /
+- name: 其他 011
+  type: vmess
+  network: ws
+  server: westsg2-ddns.oraclenat.cc
+  port: 23452
+  uuid: b72474af-2e83-4a8e-a4da-bb370dc97074
+  tls: false
+  udp: true
+  alterId: 0
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: westsg2-ddns.oraclenat.cc
+    path: /
+- name: 其他 012
+  type: vless
+  network: ws
+  server: ccy.colacloud.free.hr
+  port: 2095
+  uuid: cad177f1-8ec2-4fa1-acde-ef3560effef1
+  tls: false
+  udp: true
+  ws-opts:
+    headers:
+      Host: aurt.colacloud.free.hr
+    path: /xxxzzz
+- name: 美国 019
+  type: vmess
+  network: ws
+  server: jp2.1vpn.sbs
+  port: 80
+  uuid: df4a2a93-6717-4f90-9856-36d7a44639cc
+  tls: false
+  udp: true
+  alterId: 0
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: jp2.1vpn.sbs
+    path: /kiulujunuqs
+- name: 其他 013
+  type: vless
+  network: ws
+  server: ccy.colacloud.free.hr
+  port: 2086
+  uuid: cad177f1-8ec2-4fa1-acde-ef3560effef1
+  tls: false
+  udp: true
+  ws-opts:
+    headers:
+      Host: caaa.colacloud.free.hr
+    path: /xxxzzz
+- name: 其他 014
+  type: vmess
   network: ws
   server: 547.rtxconfigz.shop
   port: 8080
@@ -143,7 +677,7 @@ proxies:
     headers:
       Host: node4.rtxconfigz.com
     path: /
-- name: 美国 001
+- name: 美国 020
   type: vmess
   network: ws
   server: t1.620720.xyz
@@ -171,7 +705,7 @@ proxies:
     headers:
       Host: wrmelmwxlf.gktevlrqznwqqozy.fabpfs66gizmnojhcvqxwl.kytrcfzqla87gvgvs6c7kjnrubuh.cc
     path: /IOebhLMhl1CTbFHbL95myfRX2
-- name: 其他 002
+- name: 其他 015
   type: vmess
   network: ws
   server: v2ray.codefyinc.com
@@ -198,7 +732,7 @@ proxies:
     headers:
       Host: cg1c07.waimaojd.com
     path: /api/v1/graphql
-- name: 美国 002
+- name: 美国 021
   type: vmess
   network: ws
   server: support.zoom.us
@@ -212,7 +746,7 @@ proxies:
     headers:
       Host: node4.rtxconfigz.com
     path: /
-- name: 美国 003
+- name: 美国 022
   type: vmess
   network: ws
   server: 209.126.84.189
@@ -225,7 +759,7 @@ proxies:
     headers:
       Host: 209.126.84.189
     path: /vmessws
-- name: 美国 004
+- name: 美国 023
   type: vmess
   network: ws
   server: sy4.620720.xyz
@@ -239,7 +773,7 @@ proxies:
     headers:
       Host: sy4.620720.xyz
     path: /
-- name: 美国 005
+- name: 美国 024
   type: vmess
   network: ws
   server: hgtrojan.zabc.net
@@ -254,7 +788,7 @@ proxies:
     headers:
       Host: hgtrojan.zabc.net
     path: /e6395c20
-- name: 美国 006
+- name: 美国 025
   type: vmess
   network: ws
   server: cg1c01.waimaojd.com
@@ -268,7 +802,7 @@ proxies:
     headers:
       Host: cg1c01.waimaojd.com
     path: /api/v1/graphql
-- name: 美国 007
+- name: 美国 026
   type: vmess
   network: ws
   server: cg1c04.waimaojd.com
@@ -283,7 +817,7 @@ proxies:
     headers:
       Host: cg1c04.waimaojd.com
     path: /api/v1/graphql
-- name: 美国 008
+- name: 美国 027
   type: vmess
   network: ws
   server: cg1c14.waimaojd.com
@@ -298,1302 +832,212 @@ proxies:
     headers:
       Host: cg1c14.waimaojd.com
     path: /api/v1/graphql
-- name: 其他 003
-  type: trojan
-  network: grpc
-  server: fkvip102.qlgq.fun
-  port: 11789
-  password: 3c668456-cc9c-3392-9014-0f73e5a09bb3
-  skip-cert-verify: true
-  tls: true
-  udp: true
-  sni: fkvip102.qlgq.fun
-  grpc-opts:
-    grpc-service-name: fkvip102
-- name: 其他 004
-  type: trojan
-  network: grpc
-  server: fkvip102.qlgq.fun
-  port: 21789
-  password: 3c668456-cc9c-3392-9014-0f73e5a09bb3
-  skip-cert-verify: true
-  tls: true
-  udp: true
-  sni: fkvip102.qlgq.fun
-  grpc-opts:
-    grpc-service-name: fkvip102
-- name: 其他 005
-  type: trojan
-  network: grpc
-  server: fkvip102.qlgq.fun
-  port: 31789
-  password: 3c668456-cc9c-3392-9014-0f73e5a09bb3
-  skip-cert-verify: true
-  tls: true
-  udp: true
-  sni: fkvip102.qlgq.fun
-  grpc-opts:
-    grpc-service-name: fkvip102
-- name: 其他 006
-  type: trojan
-  network: grpc
-  server: ukvip101.qlgq.fun
-  port: 14568
-  password: 3c668456-cc9c-3392-9014-0f73e5a09bb3
-  skip-cert-verify: true
-  tls: true
-  udp: true
-  sni: ukvip101.qlgq.fun
-  grpc-opts:
-    grpc-service-name: ukvip101
-- name: 其他 007
-  type: trojan
-  network: grpc
-  server: ukvip101.qlgq.fun
-  port: 14586
-  password: 3c668456-cc9c-3392-9014-0f73e5a09bb3
-  skip-cert-verify: true
-  tls: true
-  udp: true
-  sni: ukvip101.qlgq.fun
-  grpc-opts:
-    grpc-service-name: ukvip101
-- name: 其他 008
-  type: trojan
-  network: grpc
-  server: ukvip101.qlgq.fun
-  port: 18885
-  password: 3c668456-cc9c-3392-9014-0f73e5a09bb3
-  skip-cert-verify: true
-  tls: true
-  udp: true
-  sni: ukvip101.qlgq.fun
-  grpc-opts:
-    grpc-service-name: ukvip101
-- name: 其他 009
-  type: trojan
-  network: grpc
-  server: klvip101.qlgq.fun
-  port: 10443
-  password: 3c668456-cc9c-3392-9014-0f73e5a09bb3
-  skip-cert-verify: true
-  tls: true
-  udp: true
-  sni: klvip101.qlgq.fun
-  grpc-opts:
-    grpc-service-name: klvip101
-- name: 其他 010
-  type: trojan
-  network: grpc
-  server: klvip101.qlgq.fun
-  port: 20443
-  password: 3c668456-cc9c-3392-9014-0f73e5a09bb3
-  skip-cert-verify: true
-  tls: true
-  udp: true
-  sni: klvip101.qlgq.fun
-  grpc-opts:
-    grpc-service-name: klvip101
-- name: 其他 011
-  type: trojan
-  network: grpc
-  server: klvip101.qlgq.fun
-  port: 30443
-  password: 3c668456-cc9c-3392-9014-0f73e5a09bb3
-  skip-cert-verify: true
-  tls: true
-  udp: true
-  sni: klvip101.qlgq.fun
-  grpc-opts:
-    grpc-service-name: klvip101
-- name: 其他 012
-  type: trojan
-  network: grpc
-  server: sgvip101.qlgq.fun
-  port: 11223
-  password: 3c668456-cc9c-3392-9014-0f73e5a09bb3
-  skip-cert-verify: true
-  tls: true
-  udp: true
-  sni: sgvip101.qlgq.fun
-  grpc-opts:
-    grpc-service-name: sgvip101
-- name: 其他 013
-  type: trojan
-  network: grpc
-  server: sgvip101.qlgq.fun
-  port: 21223
-  password: 3c668456-cc9c-3392-9014-0f73e5a09bb3
-  skip-cert-verify: true
-  tls: true
-  udp: true
-  sni: sgvip101.qlgq.fun
-  grpc-opts:
-    grpc-service-name: sgvip101
-- name: 其他 014
-  type: trojan
-  network: grpc
-  server: sgvip101.qlgq.fun
-  port: 31223
-  password: 3c668456-cc9c-3392-9014-0f73e5a09bb3
-  skip-cert-verify: true
-  tls: true
-  udp: true
-  sni: sgvip101.qlgq.fun
-  grpc-opts:
-    grpc-service-name: sgvip101
-- name: 其他 015
-  type: trojan
-  network: grpc
-  server: sgvip101.qlgq.fun
-  port: 41223
-  password: 3c668456-cc9c-3392-9014-0f73e5a09bb3
-  skip-cert-verify: true
-  tls: true
-  udp: true
-  sni: sgvip101.qlgq.fun
-  grpc-opts:
-    grpc-service-name: sgvip101
-- name: 其他 016
-  type: trojan
-  network: grpc
-  server: sgvip101.qlgq.fun
-  port: 51223
-  password: 3c668456-cc9c-3392-9014-0f73e5a09bb3
-  skip-cert-verify: true
-  tls: true
-  udp: true
-  sni: sgvip101.qlgq.fun
-  grpc-opts:
-    grpc-service-name: sgvip101
-- name: 其他 017
-  type: trojan
-  network: grpc
-  server: lavip101.qlgq.fun
-  port: 11156
-  password: 3c668456-cc9c-3392-9014-0f73e5a09bb3
-  skip-cert-verify: true
-  tls: true
-  udp: true
-  sni: lavip101.qlgq.fun
-  grpc-opts:
-    grpc-service-name: lavip101
-- name: 其他 018
-  type: trojan
-  network: grpc
-  server: lavip101.qlgq.fun
-  port: 21156
-  password: 3c668456-cc9c-3392-9014-0f73e5a09bb3
-  skip-cert-verify: true
-  tls: true
-  udp: true
-  sni: lavip101.qlgq.fun
-  grpc-opts:
-    grpc-service-name: lavip101
-- name: 其他 019
-  type: trojan
-  network: grpc
-  server: lavip101.qlgq.fun
-  port: 31156
-  password: 3c668456-cc9c-3392-9014-0f73e5a09bb3
-  skip-cert-verify: true
-  tls: true
-  udp: true
-  sni: lavip101.qlgq.fun
-  grpc-opts:
-    grpc-service-name: lavip101
-- name: 其他 020
-  type: trojan
-  network: grpc
-  server: lavip102.qlgq.fun
-  port: 49643
-  password: 3c668456-cc9c-3392-9014-0f73e5a09bb3
-  skip-cert-verify: true
-  tls: true
-  udp: true
-  sni: lavip102.qlgq.fun
-  grpc-opts:
-    grpc-service-name: lavip102
-- name: 其他 021
-  type: trojan
-  network: grpc
-  server: lavip102.qlgq.fun
-  port: 20443
-  password: 3c668456-cc9c-3392-9014-0f73e5a09bb3
-  skip-cert-verify: true
-  tls: true
-  udp: true
-  sni: lavip102.qlgq.fun
-  grpc-opts:
-    grpc-service-name: lavip102
-- name: 其他 022
-  type: trojan
-  network: grpc
-  server: lavip102.qlgq.fun
-  port: 30443
-  password: 3c668456-cc9c-3392-9014-0f73e5a09bb3
-  skip-cert-verify: true
-  tls: true
-  udp: true
-  sni: lavip102.qlgq.fun
-  grpc-opts:
-    grpc-service-name: lavip102
-- name: 其他 023
-  type: trojan
-  network: grpc
-  server: hkvip101.qlgq.fun
-  port: 12249
-  password: 3c668456-cc9c-3392-9014-0f73e5a09bb3
-  skip-cert-verify: true
-  tls: true
-  udp: true
-  sni: hkvip101.qlgq.fun
-  grpc-opts:
-    grpc-service-name: hkvip101
-- name: 其他 024
-  type: trojan
-  network: grpc
-  server: hkvip101.qlgq.fun
-  port: 22249
-  password: 3c668456-cc9c-3392-9014-0f73e5a09bb3
-  skip-cert-verify: true
-  tls: true
-  udp: true
-  sni: hkvip101.qlgq.fun
-  grpc-opts:
-    grpc-service-name: hkvip101
-- name: 其他 025
-  type: trojan
-  network: grpc
-  server: hkvip102.qlgq.fun
-  port: 32249
-  password: 3c668456-cc9c-3392-9014-0f73e5a09bb3
-  skip-cert-verify: true
-  tls: true
-  udp: true
-  sni: hkvip102.qlgq.fun
-  grpc-opts:
-    grpc-service-name: hkvip102
-- name: 其他 026
-  type: trojan
-  network: grpc
-  server: hkvip102.qlgq.fun
-  port: 42249
-  password: 3c668456-cc9c-3392-9014-0f73e5a09bb3
-  skip-cert-verify: true
-  tls: true
-  udp: true
-  sni: hkvip102.qlgq.fun
-  grpc-opts:
-    grpc-service-name: hkvip102
-- name: 其他 027
-  type: trojan
-  network: grpc
-  server: hkvip103.qlgq.fun
-  port: 52249
-  password: 3c668456-cc9c-3392-9014-0f73e5a09bb3
-  skip-cert-verify: true
-  tls: true
-  udp: true
-  sni: hkvip103.qlgq.fun
-  grpc-opts:
-    grpc-service-name: hkvip103
-- name: 其他 028
-  type: trojan
-  network: grpc
-  server: hkvip103.qlgq.fun
-  port: 11116
-  password: 3c668456-cc9c-3392-9014-0f73e5a09bb3
-  skip-cert-verify: true
-  tls: true
-  udp: true
-  sni: hkvip103.qlgq.fun
-  grpc-opts:
-    grpc-service-name: hkvip103
-- name: 其他 029
-  type: trojan
-  network: grpc
-  server: hkvip104.qlgq.fun
-  port: 45136
-  password: 3c668456-cc9c-3392-9014-0f73e5a09bb3
-  skip-cert-verify: true
-  tls: true
-  udp: true
-  sni: hkvip104.qlgq.fun
-  grpc-opts:
-    grpc-service-name: hkvip104
-- name: 其他 030
-  type: trojan
-  network: grpc
-  server: hkvip104.qlgq.fun
-  port: 46216
-  password: 3c668456-cc9c-3392-9014-0f73e5a09bb3
-  skip-cert-verify: true
-  tls: true
-  udp: true
-  sni: hkvip104.qlgq.fun
-  grpc-opts:
-    grpc-service-name: hkvip104
-- name: 其他 031
-  type: trojan
-  network: grpc
-  server: hkvip105.qlgq.fun
-  port: 41116
-  password: 3c668456-cc9c-3392-9014-0f73e5a09bb3
-  skip-cert-verify: true
-  tls: true
-  udp: true
-  sni: hkvip105.qlgq.fun
-  grpc-opts:
-    grpc-service-name: hkvip105
-- name: 其他 032
-  type: trojan
-  network: grpc
-  server: hkvip105.qlgq.fun
-  port: 51116
-  password: 3c668456-cc9c-3392-9014-0f73e5a09bb3
-  skip-cert-verify: true
-  tls: true
-  udp: true
-  sni: hkvip105.qlgq.fun
-  grpc-opts:
-    grpc-service-name: hkvip105
-- name: 澳大利亚 001
-  type: vmess
-  network: ws
-  server: 1.1.1.1
-  port: 443
-  uuid: 36f71b02-04bf-4ab6-8f17-850a002b448d
-  servername: usbk.cfip.top
-  skip-cert-verify: true
-  tls: true
-  udp: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: usbk.cfip.top
-    path: /cctv13/hd.m3u8
-- name: 其他 033
-  type: vmess
-  network: ws
-  server: usbk.cfip.top
-  port: 8443
-  uuid: 36f71b02-04bf-4ab6-8f17-850a002b448d
-  servername: usbk.cfip.top
-  skip-cert-verify: true
-  tls: true
-  udp: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: usbk.cfip.top
-    path: /cctv13/hd.m3u8
-- name: 其他 034
-  type: vmess
-  network: ws
-  server: US-Los_Angeles-A.cfip.top
-  port: 8443
-  uuid: 36f71b02-04bf-4ab6-8f17-850a002b448d
-  servername: us-los_angeles-a.cfip.top
-  skip-cert-verify: true
-  tls: true
-  udp: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: us-los_angeles-a.cfip.top
-    path: /cctv13/hd.m3u8
-- name: 其他 035
-  type: vmess
-  network: ws
-  server: US-Los_Angeles-B.cfip.top
-  port: 8443
-  uuid: 36f71b02-04bf-4ab6-8f17-850a002b448d
-  servername: us-los_angeles-b.cfip.top
-  skip-cert-verify: true
-  tls: true
-  udp: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: us-los_angeles-b.cfip.top
-    path: /cctv13/hd.m3u8
-- name: 其他 036
-  type: vmess
-  network: ws
-  server: htsub-2024.899696998.xyz
-  port: 20011
-  uuid: eb9b6d07-8644-437f-a1c5-dbed378d38ed
-  skip-cert-verify: true
-  tls: false
-  udp: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: yyyt-hk-2024.mofaxw.top
-    path: /2024
-- name: 比利时 001
-  type: vmess
-  network: ws
-  server: 57.129.25.20
-  port: 443
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: 57.129.25.20
-    path: linkvws
-- name: 美国 009
-  type: vmess
-  network: ws
-  server: 134.195.198.92
-  port: 443
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: 134.195.198.92
-    path: linkvws
-- name: 其他 037
-  type: vmess
-  network: ws
-  server: c.jamekk.org
-  port: 443
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: c.jamekk.org
-    path: linkvws
-- name: 美国 010
-  type: vmess
-  network: ws
-  server: 104.19.45.50
-  port: 2082
-  uuid: 5f3f09ad-89cb-4e94-a7ad-aa8239913555
-  skip-cert-verify: true
-  tls: false
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: ip26.6929198.xyz
-    path: github.com/Alvin9999
-- name: 美国 011
-  type: vmess
-  network: ws
-  server: 104.21.8.157
-  port: 2082
-  uuid: 112ac36f-3f53-4e26-8371-d25c028e1b9a
-  skip-cert-verify: true
-  tls: false
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: s1c.v2.v001sss.xyz
-    path: /
-- name: 美国 012
-  type: vmess
-  network: ws
-  server: 172.64.167.5
-  port: 2082
-  uuid: 5f3f09ad-89cb-4e94-a7ad-aa8239913555
-  skip-cert-verify: true
-  tls: false
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: ip26.6929198.xyz
-    path: github.com/Alvin9999
-- name: 美国 013
-  type: vmess
-  network: ws
-  server: 172.67.130.140
-  port: 2082
-  uuid: 112ac36f-3f53-4e26-8371-d25c028e1b9a
-  skip-cert-verify: true
-  tls: false
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: s1c.v2.v001sss.xyz
-    path: /
-- name: 美国 014
-  type: vmess
-  network: ws
-  server: 172.64.167.35
-  port: 2095
-  uuid: 18d96190-c10f-448f-a82a-2d36df5c3cde
-  skip-cert-verify: true
-  tls: false
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: ip21.6016725.xyz
-    path: /github.com/Alvin9999
-- name: 美国 015
-  type: vmess
-  network: ws
-  server: 172.64.166.8
-  port: 2082
-  uuid: 5f3f09ad-89cb-4e94-a7ad-aa8239913555
-  skip-cert-verify: true
-  tls: false
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: ip26.6929198.xyz
-    path: github.com/Alvin9999
-- name: 美国 016
-  type: vmess
-  network: ws
-  server: 104.19.21.63
-  port: 2095
-  uuid: 18d96190-c10f-448f-a82a-2d36df5c3cde
-  skip-cert-verify: true
-  tls: false
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: ip21.6016725.xyz
-    path: /github.com/Alvin9999
-- name: 美国 017
-  type: vmess
-  network: ws
-  server: 104.19.55.49
-  port: 2082
-  uuid: 5f3f09ad-89cb-4e94-a7ad-aa8239913555
-  skip-cert-verify: true
-  tls: false
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: ip27.6929198.xyz
-    path: github.com/Alvin9999
-- name: 美国 018
-  type: vmess
-  network: ws
-  server: russia.com
-  port: 2082
-  uuid: 5f3f09ad-89cb-4e94-a7ad-aa8239913555
-  skip-cert-verify: true
-  tls: false
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: ip26.6929198.xyz
-    path: github.com/Alvin9999
-- name: 美国 019
-  type: vmess
-  network: ws
-  server: 172.64.167.10
-  port: 2082
-  uuid: 5f3f09ad-89cb-4e94-a7ad-aa8239913555
-  skip-cert-verify: true
-  tls: false
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: ip26.6929198.xyz
-    path: github.com/Alvin9999
-- name: 美国 020
-  type: vmess
-  network: ws
-  server: 104.20.17.186
-  port: 2082
-  uuid: 5f3f09ad-89cb-4e94-a7ad-aa8239913555
-  skip-cert-verify: true
-  tls: false
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: ip26.6929198.xyz
-    path: github.com/Alvin9999
-- name: 美国 021
-  type: vmess
-  network: ws
-  server: 104.19.42.49
-  port: 2082
-  uuid: 5f3f09ad-89cb-4e94-a7ad-aa8239913555
-  skip-cert-verify: true
-  tls: false
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: ip3.6929198.xyz
-    path: github.com/Alvin9999
-- name: 美国 022
-  type: vmess
-  network: ws
-  server: 172.64.99.22
-  port: 2082
-  uuid: 5f3f09ad-89cb-4e94-a7ad-aa8239913555
-  skip-cert-verify: true
-  tls: false
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: ip26.6929198.xyz
-    path: github.com/Alvin9999
-- name: 美国 023
-  type: vmess
-  network: ws
-  server: 172.64.167.35
-  port: 2082
-  uuid: 5f3f09ad-89cb-4e94-a7ad-aa8239913555
-  skip-cert-verify: true
-  tls: false
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: ip26.6929198.xyz
-    path: github.com/Alvin9999
-- name: 美国 024
-  type: vmess
-  network: ws
-  server: 172.64.175.213
-  port: 2082
-  uuid: 5f3f09ad-89cb-4e94-a7ad-aa8239913555
-  skip-cert-verify: true
-  tls: false
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: ip26.6929198.xyz
-    path: github.com/Alvin9999
-- name: 美国 025
-  type: vmess
-  network: ws
-  server: 162.159.140.45
-  port: 2082
-  uuid: 5f3f09ad-89cb-4e94-a7ad-aa8239913555
-  skip-cert-verify: true
-  tls: false
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: ip26.6929198.xyz
-    path: github.com/Alvin9999
-- name: 美国 026
-  type: vmess
-  network: ws
-  server: singapore.com
-  port: 2082
-  uuid: 5f3f09ad-89cb-4e94-a7ad-aa8239913555
-  skip-cert-verify: true
-  tls: false
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: ip26.6929198.xyz
-    path: github.com/Alvin9999
-- name: 美国 027
-  type: vmess
-  network: ws
-  server: 172.64.166.20
-  port: 2082
-  uuid: 5f3f09ad-89cb-4e94-a7ad-aa8239913555
-  skip-cert-verify: true
-  tls: false
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: ip26.6929198.xyz
-    path: github.com/Alvin9999
 - name: 美国 028
   type: vmess
-  network: ws
-  server: 104.26.5.67
-  port: 2082
-  uuid: 5f3f09ad-89cb-4e94-a7ad-aa8239913555
+  network: tcp
+  server: 23.162.200.198
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   skip-cert-verify: true
-  tls: false
   alterId: 0
   cipher: auto
-  ws-opts:
-    headers:
-      Host: ip26.6929198.xyz
-    path: github.com/Alvin9999
+- name: 以色列 001
+  type: vmess
+  network: tcp
+  server: 149.88.23.202
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  skip-cert-verify: true
+  alterId: 0
+  cipher: auto
 - name: 美国 029
   type: vmess
   network: ws
-  server: 104.19.45.90
-  port: 2082
-  uuid: 5f3f09ad-89cb-4e94-a7ad-aa8239913555
+  server: 54.37.131.126
+  port: 80
+  uuid: d6f852a4-7eee-4d79-bca6-824e52193ba1
   skip-cert-verify: true
-  tls: false
   alterId: 0
   cipher: auto
   ws-opts:
     headers:
-      Host: ip27.6929198.xyz
-    path: github.com/Alvin9999
+      Host: google.whatsapp.snapp.torob.basalam.hesanid8.ir.
+    path: /
 - name: 美国 030
   type: vmess
-  network: ws
-  server: malaysia.com
-  port: 2082
-  uuid: 5f3f09ad-89cb-4e94-a7ad-aa8239913555
+  network: tcp
+  server: 67.220.95.3
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   skip-cert-verify: true
-  tls: false
   alterId: 0
   cipher: auto
-  ws-opts:
-    headers:
-      Host: ip26.6929198.xyz
-    path: github.com/Alvin9999
 - name: 美国 031
   type: vmess
-  network: ws
-  server: www.visa.com
-  port: 2082
-  uuid: 5f3f09ad-89cb-4e94-a7ad-aa8239913555
+  network: tcp
+  server: 38.110.1.246
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   skip-cert-verify: true
-  tls: false
   alterId: 0
   cipher: auto
-  ws-opts:
-    headers:
-      Host: ip18.6929198.xyz
-    path: /github.com/Alvin9999
 - name: 美国 032
   type: vmess
-  network: ws
-  server: 104.19.45.42
-  port: 2095
-  uuid: 18d96190-c10f-448f-a82a-2d36df5c3cde
+  network: tcp
+  server: 38.91.107.49
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   skip-cert-verify: true
-  tls: false
   alterId: 0
   cipher: auto
-  ws-opts:
-    headers:
-      Host: ip21.6016725.xyz
-    path: /github.com/Alvin9999
 - name: 美国 033
   type: vmess
-  network: ws
-  server: 104.21.238.100
-  port: 2095
-  uuid: 18d96190-c10f-448f-a82a-2d36df5c3cde
+  network: tcp
+  server: 38.244.32.211
+  port: 52080
+  uuid: 6def5996-0364-4bd6-a64e-706dfffb3686
   skip-cert-verify: true
-  tls: false
   alterId: 0
   cipher: auto
-  ws-opts:
-    headers:
-      Host: ip21.6016725.xyz
-    path: /github.com/Alvin9999
-- name: 比利时 002
-  type: vmess
-  network: ws
-  server: 57.129.24.142
-  port: 443
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: 57.129.24.142
-    path: /linkvws
 - name: 美国 034
   type: vmess
   network: ws
-  server: 23.162.200.227
-  port: 443
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  server: uk.vpn.guardxvpn.com
+  port: 22000
+  uuid: 03a95d4a-94bc-4b8f-ae7f-8bd1909d5e7f
   skip-cert-verify: true
-  tls: true
   alterId: 0
   cipher: auto
   ws-opts:
     headers:
-      Host: 23.162.200.227
-    path: /linkvws
-- name: 加拿大 002
-  type: trojan
-  network: tcp
-  server: 52.60.59.39
-  port: 22222
-  password: telegram-id-directvpn
-  skip-cert-verify: true
-  udp: true
-  sni: trojan.burgerip.co.uk
-- name: 其他 038
-  type: trojan
-  network: tcp
-  server: ent1.imyourdaddy.top
-  port: 20992
-  password: 64f33df2-4f9d-4cf3-bb69-b82b08cf149a
-  skip-cert-verify: true
-  udp: true
-  sni: sale.alibaba.com
-- name: 其他 039
+      Host: uk.vpn.guardxvpn.com
+    path: /vynox-uk-vmess-76d7de1b
+- name: 马来西亚 001
   type: vmess
-  network: ws
-  server: discord.vpnsell.beauty
-  port: 443
-  uuid: 57529232-b316-4b4e-abf1-9b6063ba0316
+  network: tcp
+  server: 47.250.135.244
+  port: 10000
+  uuid: aedc66b8-99d7-4a21-8310-61870e7f870d
   skip-cert-verify: true
-  tls: true
   alterId: 0
   cipher: auto
-  ws-opts:
-    headers:
-      Host: discord.vpnsell.beauty
-    path: /29516/iliya
-- name: 英国 001
-  type: trojan
-  network: tcp
-  server: 35.177.201.76
-  port: 22222
-  password: telegram-id-privatevpns
-  skip-cert-verify: true
-  udp: true
-- name: 日本 001
-  type: vmess
-  network: ws
-  server: 92.38.178.93
-  port: 443
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: 92.38.178.93
-    path: linkvws
-- name: 其他 040
-  type: trojan
-  network: tcp
-  server: plowman.meijireform.com
-  port: 443
-  password: an70aOaIjcCF43gOlSB6eKER53Z38DYDx8l9RCSCpYTwXS3pueyAqyFZx2zDNA
-  skip-cert-verify: true
-  udp: true
-  sni: plowman.meijireform.com
 - name: 美国 035
-  type: trojan
-  network: tcp
-  server: 154.31.114.10
-  port: 443
-  password: an70aOaIjcCF43gOlSB6eKER53Z38DYDx8l9RCSCpYTwXS3pueyAqyFZx2zDNA
-  skip-cert-verify: true
-  udp: true
-  sni: plowman.meijireform.com
-- name: 其他 041
-  type: trojan
-  network: tcp
-  server: n3.jp4589871.top
-  port: 8443
-  password: d90e5504-a42b-44c1-8289-3543471bf55a
-  skip-cert-verify: true
-  udp: true
-  sni: n3.jp4589871.top
-- name: 俄罗斯 001
   type: vmess
-  network: ws
-  server: socks5tobefree.ydns.eu
-  port: 33026
-  uuid: 06053cbe-a299-4934-bca6-0707e1416dc7
+  network: tcp
+  server: 64.204.147.69
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   skip-cert-verify: true
   tls: true
   alterId: 0
   cipher: auto
-  ws-opts:
-    headers:
-      Host: socks5tobefree.ydns.eu
-    path: /dangerzone
+- name: 伊朗 007
+  type: vmess
+  network: tcp
+  server: 151.244.213.60
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+- name: 伊朗 008
+  type: vmess
+  network: tcp
+  server: 151.244.213.62
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
 - name: 美国 036
-  type: trojan
-  network: tcp
-  server: aafrtpfxr.jpl01i9zjfegelp.5xfsur8v62.gosdk.xyz
-  port: 27001
-  password: f181b265-5fd4-456e-ad2d-c9b0446e0d51
-  skip-cert-verify: true
-  udp: true
-  sni: q08m.vgraxiw73s.hasyaf.cn
-- name: 其他 042
-  type: vmess
+  type: vless
   network: ws
-  server: bs.yichueng.org
+  server: cu.877774.xyz
   port: 443
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  skip-cert-verify: true
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  servername: xx.jimobenpao.com
+  skip-cert-verify: false
   tls: true
-  alterId: 0
-  cipher: auto
+  udp: true
+  tfo: false
   ws-opts:
     headers:
-      Host: bs.yichueng.org
-    path: linkvws
-- name: 其他 043
-  type: vmess
-  network: ws
-  server: us-new03.daluquan.top
-  port: 8880
-  uuid: 25bb1d6d-68e6-41a3-85e8-b280ac3f39eb
-  skip-cert-verify: true
-  tls: false
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: us-new03.daluquan.top
-    path: /itdog?ed=2560
+      Host: xx.jimobenpao.com
+    path: /fp=chrome
 - name: 美国 037
-  type: trojan
-  network: tcp
-  server: h.522226.xyz
-  port: 45800
-  password: xjN4xcuPGg55
-  skip-cert-verify: true
+  type: vless
+  network: ws
+  server: 172.64.150.17
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  servername: xx.jimobenpao.com
+  skip-cert-verify: false
+  tls: true
   udp: true
+  tfo: false
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+    path: /fp=chrome
 - name: 美国 038
-  type: trojan
-  network: tcp
-  server: f.522226.xyz
-  port: 45601
-  password: xjN4xcuPGg
-  skip-cert-verify: true
-  udp: true
-- name: 其他 044
-  type: vmess
+  type: vless
   network: ws
-  server: de-new01.daluquan.top
-  port: 8080
-  uuid: 25bb1d6d-68e6-41a3-85e8-b280ac3f39eb
-  skip-cert-verify: true
-  tls: false
-  alterId: 0
-  cipher: auto
+  server: 172.66.0.172
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  servername: xx.jimobenpao.com
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
   ws-opts:
     headers:
-      Host: de-new01.daluquan.top
-    path: /
+      Host: xx.jimobenpao.com
+    path: /fp=chrome
 - name: 美国 039
-  type: vmess
+  type: vless
   network: ws
-  server: shs.xiaoqi666.xyz
-  port: 2086
-  uuid: 3fd7b958-2161-46e1-b6fc-bd6bb2165312
-  skip-cert-verify: true
-  tls: false
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: shs.xiaoqi666.xyz
-    path: /
-- name: 其他 045
-  type: vmess
-  network: ws
-  server: obdii.cfd
+  server: icook.hk
   port: 443
-  uuid: 05641cf5-58d2-4ba4-a9f1-b3cda0b1fb1d
-  skip-cert-verify: true
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  servername: xx.jimobenpao.com
+  skip-cert-verify: false
   tls: true
-  alterId: 0
-  cipher: auto
+  udp: true
+  tfo: false
   ws-opts:
     headers:
-      Host: obdii.cfd
-    path: /linkws
+      Host: xx.jimobenpao.com
+    path: /fp=chrome
 - name: 美国 040
-  type: vmess
-  network: ws
-  server: fkyyg.mmzhk.website
-  port: 443
-  uuid: df86d394-e937-4777-819d-f71389595696
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: fkyyg.mmzhk.website
-    path: /
-- name: 其他 046
-  type: vmess
-  network: ws
-  server: fnujs.whmvmkwuey.store
-  port: 443
-  uuid: 4d463e12-30d0-4c43-826c-ada171bd81db
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: fnujs.whmvmkwuey.store
-    path: /
-- name: 其他 047
-  type: trojan
-  network: tcp
-  server: ent1.imyourdaddy.top
-  port: 20983
-  password: 64f33df2-4f9d-4cf3-bb69-b82b08cf149a
-  skip-cert-verify: true
-  udp: true
-  sni: sale.alibaba.com
-- name: 其他 048
-  type: trojan
-  network: tcp
-  server: ent1.imyourdaddy.top
-  port: 20982
-  password: 64f33df2-4f9d-4cf3-bb69-b82b08cf149a
-  skip-cert-verify: true
-  udp: true
-  sni: sale.alibaba.com
-- name: 美国 041
-  type: vmess
-  network: ws
-  server: 172.64.166.16
-  port: 2082
-  uuid: 5f3f09ad-89cb-4e94-a7ad-aa8239913555
-  skip-cert-verify: true
-  tls: false
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: ip14.6929198.xyz
-    path: github.com/Alvin9999
-- name: 美国 042
-  type: vmess
-  network: ws
-  server: 104.19.47.65
-  port: 2082
-  uuid: 5f3f09ad-89cb-4e94-a7ad-aa8239913555
-  skip-cert-verify: true
-  tls: false
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: ip8.6929198.xyz
-    path: github.com/Alvin9999
-- name: 美国 043
-  type: vmess
-  network: ws
-  server: 172.64.175.88
-  port: 2082
-  uuid: 5f3f09ad-89cb-4e94-a7ad-aa8239913555
-  skip-cert-verify: true
-  tls: false
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: ip6.6929198.xyz
-    path: github.com/Alvin9999
-- name: 其他 049
-  type: trojan
-  network: tcp
-  server: ent1.imyourdaddy.top
-  port: 20987
-  password: 64f33df2-4f9d-4cf3-bb69-b82b08cf149a
-  skip-cert-verify: true
-  udp: true
-  sni: sale.alibaba.com
-- name: 美国 044
-  type: vmess
-  network: ws
-  server: 104.19.45.17
-  port: 2095
-  uuid: 18d96190-c10f-448f-a82a-2d36df5c3cde
-  skip-cert-verify: true
-  tls: false
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: ip20.6016725.xyz
-    path: /github.com/Alvin9999
-- name: 美国 045
-  type: vmess
-  network: ws
-  server: fbi.gov
-  port: 2095
-  uuid: 18d96190-c10f-448f-a82a-2d36df5c3cde
-  skip-cert-verify: true
-  tls: false
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: ip20.6016725.xyz
-    path: /github.com/Alvin9999
-- name: 美国 046
-  type: vmess
-  network: ws
-  server: singapore.com
-  port: 2095
-  uuid: 18d96190-c10f-448f-a82a-2d36df5c3cde
-  skip-cert-verify: true
-  tls: false
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: ip20.6016725.xyz
-    path: /github.com/Alvin9999
-- name: 美国 047
-  type: vmess
-  network: ws
-  server: 104.19.21.230
-  port: 2095
-  uuid: 18d96190-c10f-448f-a82a-2d36df5c3cde
-  skip-cert-verify: true
-  tls: false
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: ip20.6016725.xyz
-    path: /github.com/Alvin9999
-- name: 美国 048
-  type: vmess
-  network: ws
-  server: 172.64.167.44
-  port: 2095
-  uuid: 18d96190-c10f-448f-a82a-2d36df5c3cde
-  skip-cert-verify: true
-  tls: false
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: ip20.6016725.xyz
-    path: /github.com/Alvin9999
-- name: 英国 002
-  type: vmess
-  network: ws
-  server: frankfurt.faforex.eu.org
-  port: 23451
-  uuid: dc2a661c-b3eb-4e39-8853-90a5f791e699
-  tls: false
-  udp: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: us-new03.daluquan.top
-    path: /itdog?ed=2560
-- name: 美国 049
-  type: vmess
-  network: ws
-  server: shhh001.oraclenat.cc
-  port: 23451
-  uuid: b72474af-2e83-4a8e-a4da-bb370dc97074
-  tls: false
-  udp: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: shhh001.oraclenat.cc
-    path: /
-- name: 美国 050
-  type: vmess
-  network: ws
-  server: visa.com
-  port: 443
-  uuid: 402d0617-2cc5-4f15-98b3-285e399abb70
-  tls: false
-  udp: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: go.daluquan.top
-    path: /
-- name: 其他 050
-  type: vmess
-  network: ws
-  server: westsg2-ddns.oraclenat.cc
-  port: 23452
-  uuid: b72474af-2e83-4a8e-a4da-bb370dc97074
-  tls: false
-  udp: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: westsg2-ddns.oraclenat.cc
-    path: /
-- name: 其他 051
   type: vless
   network: ws
-  server: ccy.colacloud.free.hr
-  port: 2095
-  uuid: cad177f1-8ec2-4fa1-acde-ef3560effef1
-  tls: false
+  server: www.hltv.org
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  servername: xx.jimobenpao.com
+  skip-cert-verify: false
+  tls: true
   udp: true
+  tfo: false
   ws-opts:
     headers:
-      Host: aurt.colacloud.free.hr
-    path: /xxxzzz
-- name: 美国 051
-  type: vmess
-  network: ws
-  server: jp2.1vpn.sbs
-  port: 80
-  uuid: df4a2a93-6717-4f90-9856-36d7a44639cc
-  tls: false
-  udp: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: jp2.1vpn.sbs
-    path: /kiulujunuqs
-- name: 其他 052
+      Host: xx.jimobenpao.com
+    path: /fp=chrome
+- name: 英国 004
   type: vless
-  network: ws
-  server: ccy.colacloud.free.hr
-  port: 2086
-  uuid: cad177f1-8ec2-4fa1-acde-ef3560effef1
-  tls: false
+  network: grpc
+  server: 82.24.145.26
+  port: 443
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  servername: dc56f0g.pl6.hopnode.icu
+  skip-cert-verify: false
+  tls: true
   udp: true
-  ws-opts:
-    headers:
-      Host: caaa.colacloud.free.hr
-    path: /xxxzzz
+  tfo: false
+  client-fingerprint: firefox
 - name: 捷克 001
   type: vmess
   network: ws
@@ -1646,7 +1090,7 @@ proxies:
     headers:
       Host: sazgar.serveirc.com
     path: /
-- name: 其他 053
+- name: 其他 016
   type: vmess
   network: ws
   server: yhnsb3.shabijichang.com
@@ -1686,7 +1130,7 @@ proxies:
     headers:
       Host: internet.life.com.by
     path: /vmess
-- name: 美国 052
+- name: 美国 041
   type: vmess
   network: ws
   server: 118ejob.ir
@@ -1699,7 +1143,7 @@ proxies:
     headers:
       Host: at1-vmess.sshmax.xyz
     path: /vmess
-- name: 其他 054
+- name: 其他 017
   type: vmess
   network: ws
   server: a3.bcbot.in
@@ -1726,7 +1170,7 @@ proxies:
     headers:
       Host: skuone.serveminecraft.net
     path: /
-- name: 加拿大 003
+- name: 加拿大 002
   type: vmess
   network: ws
   server: 142.171.79.10
@@ -1753,7 +1197,7 @@ proxies:
     headers:
       Host: dl.kgvn.garenanow.com
     path: /zenpn.com
-- name: 其他 055
+- name: 其他 018
   type: vmess
   network: ws
   server: jp.takeshi.wiki
@@ -1766,7 +1210,7 @@ proxies:
     headers:
       Host: dl.kgvn.garenanow.com
     path: /takeshi.wiki
-- name: 荷兰 001
+- name: 荷兰 002
   type: vmess
   network: ws
   server: 46.182.107.72
@@ -1780,7 +1224,7 @@ proxies:
     headers:
       Host: www.11302851.xyz
     path: /path/1704276466760
-- name: 美国 053
+- name: 美国 042
   type: vmess
   network: ws
   server: 38.54.185.112
@@ -1794,7 +1238,7 @@ proxies:
     headers:
       Host: www.73664999.xyz
     path: /path/1701091133409
-- name: 美国 054
+- name: 美国 043
   type: vmess
   network: ws
   server: 104.17.171.34
@@ -1807,7 +1251,7 @@ proxies:
     headers:
       Host: ccs.hostmjj.com
     path: /
-- name: 加拿大 004
+- name: 加拿大 003
   type: vmess
   network: ws
   server: 142.171.215.99
@@ -1821,7 +1265,7 @@ proxies:
     headers:
       Host: www.62644213.xyz
     path: /path/1704188270531
-- name: 美国 055
+- name: 美国 044
   type: vmess
   network: ws
   server: 142.4.101.8
@@ -1835,7 +1279,7 @@ proxies:
     headers:
       Host: www.23494000.xyz
     path: /path/1704363182493
-- name: 美国 056
+- name: 美国 045
   type: vmess
   network: ws
   server: 192.74.243.33
@@ -1849,7 +1293,7 @@ proxies:
     headers:
       Host: www.44509344.xyz
     path: /path/1704363182493
-- name: 美国 057
+- name: 美国 046
   type: vmess
   network: ws
   server: 142.4.107.184
@@ -1876,7 +1320,7 @@ proxies:
     headers:
       Host: mizban888.servecounterstrike.com
     path: /
-- name: 美国 058
+- name: 美国 047
   type: vmess
   network: ws
   server: 142.4.116.241
@@ -1890,7 +1334,7 @@ proxies:
     headers:
       Host: www.90224962.xyz
     path: /path/1704188270531
-- name: 美国 059
+- name: 美国 048
   type: vmess
   network: ws
   server: 142.4.110.44
@@ -1904,7 +1348,7 @@ proxies:
     headers:
       Host: www.24364264.xyz
     path: /path/1704363182493
-- name: 美国 060
+- name: 美国 049
   type: vmess
   network: ws
   server: 198.2.204.40
@@ -1932,7 +1376,7 @@ proxies:
     headers:
       Host: tabyan777.sytes.net
     path: /
-- name: 加拿大 005
+- name: 加拿大 004
   type: vmess
   network: ws
   server: 142.171.61.106
@@ -1946,7 +1390,7 @@ proxies:
     headers:
       Host: www.88166954.xyz
     path: /path/1704188270531
-- name: 加拿大 006
+- name: 加拿大 005
   type: vmess
   network: ws
   server: 142.171.238.19
@@ -1960,7 +1404,7 @@ proxies:
     headers:
       Host: www.76482812.xyz
     path: /path/1703493333049
-- name: 美国 061
+- name: 美国 050
   type: vmess
   network: ws
   server: 142.0.131.72
@@ -1974,7 +1418,7 @@ proxies:
     headers:
       Host: www.67271089.xyz
     path: /path/1704188270531
-- name: 美国 062
+- name: 美国 051
   type: vmess
   network: ws
   server: 198.2.222.77
@@ -1988,7 +1432,7 @@ proxies:
     headers:
       Host: www.62679611.xyz
     path: /path/1704363182493
-- name: 美国 063
+- name: 美国 052
   type: vmess
   network: ws
   server: 137.175.49.221
@@ -2002,7 +1446,7 @@ proxies:
     headers:
       Host: www.36443410.xyz
     path: /path/1704363182493
-- name: 美国 064
+- name: 美国 053
   type: vmess
   network: ws
   server: 198.2.213.179
@@ -2016,7 +1460,7 @@ proxies:
     headers:
       Host: www.71585518.xyz
     path: /path/1704363182493
-- name: 美国 065
+- name: 美国 054
   type: vmess
   network: ws
   server: 198.2.204.51
@@ -2030,7 +1474,7 @@ proxies:
     headers:
       Host: www.44337922.xyz
     path: /path/1704095122778
-- name: 美国 066
+- name: 美国 055
   type: vmess
   network: ws
   server: 38.63.17.164
@@ -2044,7 +1488,7 @@ proxies:
     headers:
       Host: www.84206290.xyz
     path: /path/1704095122778
-- name: 美国 067
+- name: 美国 056
   type: vmess
   network: ws
   server: 198.2.204.135
@@ -2058,7 +1502,7 @@ proxies:
     headers:
       Host: www.43444988.xyz
     path: /path/1704363182493
-- name: 美国 068
+- name: 美国 057
   type: vmess
   network: ws
   server: 142.4.104.104
@@ -2072,7 +1516,7 @@ proxies:
     headers:
       Host: www.64102475.xyz
     path: /path/1704363182493
-- name: 美国 069
+- name: 美国 058
   type: vmess
   network: ws
   server: 198.2.202.25
@@ -2086,7 +1530,7 @@ proxies:
     headers:
       Host: www.94231160.xyz
     path: /path/1704095122778
-- name: 美国 070
+- name: 美国 059
   type: vmess
   network: ws
   server: 137.175.49.195
@@ -2100,7 +1544,7 @@ proxies:
     headers:
       Host: www.37195723.xyz
     path: /path/1704095122778
-- name: 美国 071
+- name: 美国 060
   type: vmess
   network: ws
   server: 137.175.32.91
@@ -2114,7 +1558,7 @@ proxies:
     headers:
       Host: www.94152251.xyz
     path: /path/1704363182493
-- name: 加拿大 007
+- name: 加拿大 006
   type: vmess
   network: ws
   server: 142.171.237.242
@@ -2128,7 +1572,7 @@ proxies:
     headers:
       Host: www.71532237.xyz
     path: /path/1704188270531
-- name: 瑞典 001
+- name: 瑞典 002
   type: vmess
   network: ws
   server: 148.135.38.107
@@ -2142,7 +1586,7 @@ proxies:
     headers:
       Host: www.13861936.xyz
     path: /path/1704363182493
-- name: 美国 072
+- name: 美国 061
   type: vmess
   network: ws
   server: 142.4.100.120
@@ -2156,7 +1600,7 @@ proxies:
     headers:
       Host: www.26959851.xyz
     path: /path/1704012351832
-- name: 美国 073
+- name: 美国 062
   type: vmess
   network: ws
   server: 142.4.96.5
@@ -2170,7 +1614,7 @@ proxies:
     headers:
       Host: www.37511588.xyz
     path: /path/1704363182493
-- name: 美国 074
+- name: 美国 063
   type: vmess
   network: ws
   server: 137.175.18.85
@@ -2184,7 +1628,7 @@ proxies:
     headers:
       Host: www.66273264.xyz
     path: /path/1704012351832
-- name: 美国 075
+- name: 美国 064
   type: vmess
   network: ws
   server: 64.32.8.216
@@ -2198,7 +1642,7 @@ proxies:
     headers:
       Host: www.58116899.xyz
     path: /path/1704188270531
-- name: 美国 076
+- name: 美国 065
   type: vmess
   network: ws
   server: 108.186.116.173
@@ -2212,7 +1656,7 @@ proxies:
     headers:
       Host: www.71034070.xyz
     path: /path/1703837837728
-- name: 美国 077
+- name: 美国 066
   type: vmess
   network: ws
   server: 142.4.126.34
@@ -2226,7 +1670,7 @@ proxies:
     headers:
       Host: www.60184527.xyz
     path: /path/1704276466760
-- name: 加拿大 008
+- name: 加拿大 007
   type: vmess
   network: ws
   server: 142.171.141.211
@@ -2240,7 +1684,7 @@ proxies:
     headers:
       Host: www.53649262.xyz
     path: /path/1703924658447
-- name: 中国 001
+- name: 中国 002
   type: vmess
   network: ws
   server: 45.199.138.185
@@ -2254,7 +1698,7 @@ proxies:
     headers:
       Host: www.15697065.xyz
     path: /path/1704363182493
-- name: 瑞典 002
+- name: 瑞典 003
   type: vmess
   network: ws
   server: 148.135.9.156
@@ -2268,7 +1712,7 @@ proxies:
     headers:
       Host: www.30121911.xyz
     path: /path/1704363182493
-- name: 美国 078
+- name: 美国 067
   type: vmess
   network: ws
   server: 142.4.116.177
@@ -2282,7 +1726,7 @@ proxies:
     headers:
       Host: www.96128725.xyz
     path: /path/1703493333049
-- name: 美国 079
+- name: 美国 068
   type: vmess
   network: ws
   server: 137.175.18.182
@@ -2296,7 +1740,7 @@ proxies:
     headers:
       Host: www.87140386.xyz
     path: /path/1704363182493
-- name: 美国 080
+- name: 美国 069
   type: vmess
   network: ws
   server: 192.74.249.6
@@ -2310,7 +1754,7 @@ proxies:
     headers:
       Host: www.37790958.xyz
     path: /path/1703755625558
-- name: 加拿大 009
+- name: 加拿大 008
   type: vmess
   network: ws
   server: 142.171.215.52
@@ -2324,7 +1768,7 @@ proxies:
     headers:
       Host: www.69062911.xyz
     path: /path/1704188270531
-- name: 美国 081
+- name: 美国 070
   type: vmess
   network: ws
   server: 137.175.47.183
@@ -2338,7 +1782,7 @@ proxies:
     headers:
       Host: www.23602249.xyz
     path: /path/1704276466760
-- name: 美国 082
+- name: 美国 071
   type: vmess
   network: ws
   server: 198.2.197.77
@@ -2352,7 +1796,7 @@ proxies:
     headers:
       Host: www.39619212.xyz
     path: /path/1704276466760
-- name: 加拿大 010
+- name: 加拿大 009
   type: vmess
   network: ws
   server: 142.171.187.178
@@ -2366,7 +1810,7 @@ proxies:
     headers:
       Host: www.70615435.xyz
     path: /path/1704188270531
-- name: 美国 083
+- name: 美国 072
   type: vmess
   network: ws
   server: 142.4.110.10
@@ -2380,7 +1824,7 @@ proxies:
     headers:
       Host: www.25208010.xyz
     path: /path/1703755625558
-- name: 瑞典 003
+- name: 瑞典 004
   type: vmess
   network: ws
   server: 148.135.14.99
@@ -2394,7 +1838,7 @@ proxies:
     headers:
       Host: www.20414124.xyz
     path: /path/1704188270531
-- name: 美国 084
+- name: 美国 073
   type: vmess
   network: ws
   server: 137.175.4.43
@@ -2408,7 +1852,7 @@ proxies:
     headers:
       Host: www.83008320.xyz
     path: /path/1704276466760
-- name: 美国 085
+- name: 美国 074
   type: vmess
   network: ws
   server: 192.74.241.197
@@ -2422,7 +1866,7 @@ proxies:
     headers:
       Host: www.17144479.xyz
     path: /path/1704188270531
-- name: 瑞典 004
+- name: 瑞典 005
   type: vmess
   network: ws
   server: 148.135.31.171
@@ -2436,7 +1880,7 @@ proxies:
     headers:
       Host: www.72672771.xyz
     path: /path/1703924658447
-- name: 美国 086
+- name: 美国 075
   type: vmess
   network: ws
   server: 142.4.112.138
@@ -2450,7 +1894,7 @@ proxies:
     headers:
       Host: www.18469970.xyz
     path: /path/1703924658447
-- name: 美国 087
+- name: 美国 076
   type: vmess
   network: ws
   server: 142.4.96.211
@@ -2464,7 +1908,7 @@ proxies:
     headers:
       Host: www.92308907.xyz
     path: /path/1704095122778
-- name: 美国 088
+- name: 美国 077
   type: vmess
   network: ws
   server: 142.4.102.177
@@ -2478,7 +1922,7 @@ proxies:
     headers:
       Host: www.22796359.xyz
     path: /path/1704188270531
-- name: 美国 089
+- name: 美国 078
   type: vmess
   network: ws
   server: 199.180.103.52
@@ -2492,7 +1936,7 @@ proxies:
     headers:
       Host: www.75322715.xyz
     path: /path/1703493333049
-- name: 美国 090
+- name: 美国 079
   type: vmess
   network: ws
   server: 142.4.121.227
@@ -2506,7 +1950,7 @@ proxies:
     headers:
       Host: www.43535620.xyz
     path: /path/1704363182493
-- name: 瑞典 005
+- name: 瑞典 006
   type: vmess
   network: ws
   server: 148.135.33.140
@@ -2520,7 +1964,7 @@ proxies:
     headers:
       Host: www.31270022.xyz
     path: /path/1704188270531
-- name: 美国 091
+- name: 美国 080
   type: vmess
   network: ws
   server: 137.175.4.59
@@ -2534,7 +1978,7 @@ proxies:
     headers:
       Host: www.54790250.xyz
     path: /path/1704276466760
-- name: 美国 092
+- name: 美国 081
   type: vmess
   network: ws
   server: 156.249.18.66
@@ -2548,7 +1992,7 @@ proxies:
     headers:
       Host: www.72281149.xyz
     path: /path/1704276466760
-- name: 加拿大 011
+- name: 加拿大 010
   type: vmess
   network: ws
   server: 142.171.149.75
@@ -2562,7 +2006,7 @@ proxies:
     headers:
       Host: www.11640247.xyz
     path: /path/1704188270531
-- name: 美国 093
+- name: 美国 082
   type: vmess
   network: ws
   server: skk.moe
@@ -2589,7 +2033,7 @@ proxies:
     headers:
       Host: sazgar22.zapto.org
     path: /
-- name: 其他 056
+- name: 其他 019
   type: vmess
   network: ws
   server: data-us-v1.shwjfkw.cn
@@ -2602,7 +2046,7 @@ proxies:
     headers:
       Host: data-us-v1.shwjfkw.cn
     path: /debian
-- name: 中国 002
+- name: 中国 003
   type: vmess
   network: tcp
   server: 154.90.39.63
@@ -2611,7 +2055,7 @@ proxies:
   skip-cert-verify: true
   alterId: 0
   cipher: auto
-- name: 美国 094
+- name: 美国 083
   type: vmess
   network: ws
   server: 107.148.25.129
@@ -2625,7 +2069,7 @@ proxies:
     headers:
       Host: www.19940750.xyz
     path: /path/1704188270531
-- name: 美国 095
+- name: 美国 084
   type: vmess
   network: ws
   server: 107.148.86.150
@@ -2652,7 +2096,7 @@ proxies:
     headers:
       Host: sazgar.serveirc.com
     path: /
-- name: 美国 096
+- name: 美国 085
   type: vmess
   network: ws
   server: 142.4.102.83
@@ -2666,7 +2110,7 @@ proxies:
     headers:
       Host: www.38625324.xyz
     path: /path/1704276466760
-- name: 荷兰 002
+- name: 荷兰 003
   type: vmess
   network: ws
   server: 45.58.174.92
@@ -2680,7 +2124,7 @@ proxies:
     headers:
       Host: www.74386585.xyz
     path: /path/1704188270531
-- name: 日本 002
+- name: 日本 001
   type: vmess
   network: ws
   server: 103.35.188.226
@@ -2693,7 +2137,7 @@ proxies:
     headers:
       Host: 103.35.188.226
     path: /vmess
-- name: 美国 097
+- name: 美国 086
   type: vmess
   network: ws
   server: 38.54.185.114
@@ -2707,7 +2151,7 @@ proxies:
     headers:
       Host: www.73664999.xyz
     path: /path/1703755625558
-- name: 美国 098
+- name: 美国 087
   type: vmess
   network: ws
   server: 137.175.49.209
@@ -2756,7 +2200,7 @@ proxies:
     headers:
       Host: 43.201.253.222
     path: /c841c903-7657-41f7-bf55-b41dd9456179
-- name: 加拿大 012
+- name: 加拿大 011
   type: vmess
   network: tcp
   server: 198.57.27.212
@@ -2765,7 +2209,7 @@ proxies:
   skip-cert-verify: true
   alterId: 0
   cipher: auto
-- name: 中国 003
+- name: 中国 004
   type: vmess
   network: tcp
   server: 39.103.165.178
@@ -2774,7 +2218,7 @@ proxies:
   skip-cert-verify: true
   alterId: 0
   cipher: auto
-- name: 日本 003
+- name: 日本 002
   type: vmess
   network: tcp
   server: 139.162.125.97
@@ -2783,7 +2227,7 @@ proxies:
   skip-cert-verify: true
   alterId: 0
   cipher: auto
-- name: 日本 004
+- name: 日本 003
   type: vmess
   network: tcp
   server: 167.179.111.237
@@ -2806,7 +2250,7 @@ proxies:
     headers:
       Host: www.42088326.xyz
     path: /path/143013092425
-- name: 德国 001
+- name: 德国 003
   type: vmess
   network: tcp
   server: kz-v2ray.ipracevpn.com
@@ -2842,7 +2286,7 @@ proxies:
     headers:
       Host: m.zoom.us
     path: /Dialog Zoom
-- name: 中国 004
+- name: 中国 005
   type: vmess
   network: tcp
   server: 45.121.48.196
@@ -2851,7 +2295,7 @@ proxies:
   skip-cert-verify: true
   alterId: 0
   cipher: auto
-- name: 中国 005
+- name: 中国 006
   type: vmess
   network: tcp
   server: 45.121.48.172
@@ -2860,7 +2304,7 @@ proxies:
   skip-cert-verify: true
   alterId: 0
   cipher: auto
-- name: 其他 057
+- name: 其他 020
   type: vmess
   network: ws
   server: adenc35.fixedlfoat.top
@@ -2874,7 +2318,7 @@ proxies:
     headers:
       Host: adenc35.fixedlfoat.top
     path: /linkws
-- name: 美国 099
+- name: 美国 088
   type: vmess
   network: tcp
   server: 104.237.128.72
@@ -2883,7 +2327,7 @@ proxies:
   skip-cert-verify: true
   alterId: 0
   cipher: auto
-- name: 美国 100
+- name: 美国 089
   type: vmess
   network: ws
   server: 172.67.183.110
@@ -2897,7 +2341,7 @@ proxies:
     headers:
       Host: waynn.makeup
     path: linkvws
-- name: 美国 101
+- name: 美国 090
   type: vmess
   network: ws
   server: 104.21.53.12
@@ -2911,7 +2355,7 @@ proxies:
     headers:
       Host: ophelia.mom
     path: linkvws
-- name: 美国 102
+- name: 美国 091
   type: vmess
   network: ws
   server: 104.21.75.246
@@ -2925,7 +2369,7 @@ proxies:
     headers:
       Host: cf.tonyluk.link
     path: /ophelia.mom:443/linkvws
-- name: 美国 103
+- name: 美国 092
   type: vmess
   network: ws
   server: 172.67.131.150
@@ -2939,7 +2383,7 @@ proxies:
     headers:
       Host: oliv.beauty
     path: linkvws
-- name: 美国 104
+- name: 美国 093
   type: vmess
   network: ws
   server: 104.21.91.254
@@ -2953,7 +2397,7 @@ proxies:
     headers:
       Host: waynn.makeup
     path: linkvws
-- name: 美国 105
+- name: 美国 094
   type: vmess
   network: ws
   server: 104.21.4.29
@@ -2967,7 +2411,7 @@ proxies:
     headers:
       Host: oliv.beauty
     path: linkvws
-- name: 美国 106
+- name: 美国 095
   type: vmess
   network: tcp
   server: vps-837611db.vps.ovh.us
@@ -2977,7 +2421,7 @@ proxies:
   tls: true
   alterId: 0
   cipher: auto
-- name: 其他 058
+- name: 其他 021
   type: vmess
   network: ws
   server: 30.vmessprotocol.telegram-vmessprotocol-channel.space
@@ -2991,7 +2435,7 @@ proxies:
     headers:
       Host: ophelia.mom
     path: linkvws
-- name: 其他 059
+- name: 其他 022
   type: vmess
   network: ws
   server: linde06.indiavideo.sbs
@@ -3005,7 +2449,7 @@ proxies:
     headers:
       Host: linde06.indiavideo.sbs
     path: /linkws
-- name: 美国 107
+- name: 美国 096
   type: vmess
   network: ws
   server: 172.67.164.184
@@ -3019,7 +2463,7 @@ proxies:
     headers:
       Host: alvvin.click
     path: linkvws
-- name: 美国 108
+- name: 美国 097
   type: vmess
   network: ws
   server: 104.21.50.177
@@ -3033,7 +2477,7 @@ proxies:
     headers:
       Host: alvvin.click
     path: linkvws
-- name: 美国 109
+- name: 美国 098
   type: vmess
   network: ws
   server: 172.67.207.114
@@ -3047,7 +2491,7 @@ proxies:
     headers:
       Host: ophelia.mom
     path: linkvws
-- name: 美国 110
+- name: 美国 099
   type: vmess
   network: ws
   server: 172.67.215.202
@@ -3061,7 +2505,7 @@ proxies:
     headers:
       Host: octavi.cfd
     path: linkvws
-- name: 美国 111
+- name: 美国 100
   type: vmess
   network: ws
   server: 172.67.179.37
@@ -3075,7 +2519,7 @@ proxies:
     headers:
       Host: octavi.cfd
     path: linkvws
-- name: 美国 112
+- name: 美国 101
   type: vmess
   network: ws
   server: 104.21.27.139
@@ -3089,7 +2533,7 @@ proxies:
     headers:
       Host: edeen.makeup
     path: linkvws
-- name: 美国 113
+- name: 美国 102
   type: vmess
   network: ws
   server: 172.67.142.191
@@ -3103,7 +2547,7 @@ proxies:
     headers:
       Host: edeen.makeup
     path: linkvws
-- name: 美国 114
+- name: 美国 103
   type: vmess
   network: ws
   server: 172.67.197.82
@@ -3117,7 +2561,7 @@ proxies:
     headers:
       Host: odelia.autos
     path: linkvws
-- name: 其他 060
+- name: 其他 023
   type: vmess
   network: ws
   server: vmessprotocol.telegram-vmessprotocol-channel.space
@@ -3131,7 +2575,7 @@ proxies:
     headers:
       Host: ophelia.mom
     path: linkvws
-- name: 美国 115
+- name: 美国 104
   type: vmess
   network: ws
   server: 104.21.31.183
@@ -3145,7 +2589,7 @@ proxies:
     headers:
       Host: octavi.cfd
     path: linkvws
-- name: 其他 061
+- name: 其他 024
   type: vmess
   network: ws
   server: oliv.beauty
@@ -3159,7 +2603,7 @@ proxies:
     headers:
       Host: oliv.beauty
     path: linkvws
-- name: 其他 062
+- name: 其他 025
   type: vmess
   network: ws
   server: edeen.makeup
@@ -3173,7 +2617,7 @@ proxies:
     headers:
       Host: edeen.makeup
     path: linkvws
-- name: 美国 116
+- name: 美国 105
   type: vmess
   network: ws
   server: 104.21.91.73
@@ -3187,7 +2631,7 @@ proxies:
     headers:
       Host: adenc35.fixedlfoat.top
     path: /linkws
-- name: 美国 117
+- name: 美国 106
   type: vmess
   network: ws
   server: 172.67.194.2
@@ -3201,7 +2645,7 @@ proxies:
     headers:
       Host: alvvin.click
     path: linkvws
-- name: 其他 063
+- name: 其他 026
   type: vmess
   network: ws
   server: octavi.cfd
@@ -3215,7 +2659,7 @@ proxies:
     headers:
       Host: octavi.cfd
     path: linkvws
-- name: 其他 064
+- name: 其他 027
   type: vmess
   network: ws
   server: alvvin.click
@@ -3229,7 +2673,7 @@ proxies:
     headers:
       Host: alvvin.click
     path: linkvws
-- name: 美国 118
+- name: 美国 107
   type: vmess
   network: tcp
   server: 162.251.62.115
@@ -3238,7 +2682,7 @@ proxies:
   skip-cert-verify: true
   alterId: 0
   cipher: auto
-- name: 美国 119
+- name: 美国 108
   type: vmess
   network: ws
   server: ophelia.mom
@@ -3252,7 +2696,7 @@ proxies:
     headers:
       Host: ophelia.mom
     path: linkvws
-- name: 美国 120
+- name: 美国 109
   type: vmess
   network: ws
   server: 104.21.21.88
@@ -3266,7 +2710,7 @@ proxies:
     headers:
       Host: odelia.autos
     path: linkvws
-- name: 美国 121
+- name: 美国 110
   type: vmess
   network: ws
   server: rlhrwtqusd.site
@@ -3280,7 +2724,7 @@ proxies:
     headers:
       Host: rlhrwtqusd.site
     path: /kwhmvws
-- name: 美国 122
+- name: 美国 111
   type: vmess
   network: tcp
   server: 38.75.137.27
@@ -3289,7 +2733,7 @@ proxies:
   skip-cert-verify: true
   alterId: 0
   cipher: auto
-- name: 美国 123
+- name: 美国 112
   type: vmess
   network: tcp
   server: 172.99.190.12
@@ -3298,7 +2742,7 @@ proxies:
   skip-cert-verify: true
   alterId: 0
   cipher: auto
-- name: 美国 124
+- name: 美国 113
   type: vmess
   network: ws
   server: 172.67.206.124
@@ -3312,7 +2756,7 @@ proxies:
     headers:
       Host: rlhrwtqusd.site
     path: /kwhmvws
-- name: 其他 065
+- name: 其他 028
   type: vmess
   network: ws
   server: hms082.gwdef.sbs
@@ -3326,7 +2770,7 @@ proxies:
     headers:
       Host: gwdef.sbs
     path: /linkws
-- name: 其他 066
+- name: 其他 029
   type: vmess
   network: ws
   server: jahfkjha.cfd
@@ -3340,7 +2784,7 @@ proxies:
     headers:
       Host: jahfkjha.cfd
     path: /linkws
-- name: 其他 067
+- name: 其他 030
   type: vmess
   network: ws
   server: 7.vmessprotocol.join.telegram-vmessprotocol-channel.space
@@ -3354,7 +2798,7 @@ proxies:
     headers:
       Host: ophelia.mom
     path: linkvws
-- name: 美国 125
+- name: 美国 114
   type: vmess
   network: tcp
   server: 138.2.44.211
@@ -3363,7 +2807,7 @@ proxies:
   skip-cert-verify: true
   alterId: 64
   cipher: auto
-- name: 其他 068
+- name: 其他 031
   type: vmess
   network: ws
   server: hms02opi.fxiaomi.sbs
@@ -3377,7 +2821,7 @@ proxies:
     headers:
       Host: hms02.fxiaomi.sbs
     path: /link
-- name: 美国 126
+- name: 美国 115
   type: vmess
   network: ws
   server: hms04.xmivideo.cfd
@@ -3391,7 +2835,7 @@ proxies:
     headers:
       Host: xmivideo.cfd
     path: /linkws
-- name: 美国 127
+- name: 美国 116
   type: vmess
   network: tcp
   server: 129.146.46.181
@@ -3400,7 +2844,7 @@ proxies:
   skip-cert-verify: true
   alterId: 0
   cipher: auto
-- name: 其他 069
+- name: 其他 032
   type: vmess
   network: ws
   server: glweidf.cfd
@@ -3414,7 +2858,7 @@ proxies:
     headers:
       Host: glweidf.cfd
     path: /linkws
-- name: 美国 128
+- name: 美国 117
   type: vmess
   network: ws
   server: afrhms16v.bestxray.buzz
@@ -3470,7 +2914,7 @@ proxies:
     headers:
       Host: odelia.autos
     path: linkvws
-- name: 其他 070
+- name: 其他 033
   type: vmess
   network: ws
   server: 22.vmessprotocol.telegram-vmessprotocol-channel.space
@@ -3582,95 +3026,6 @@ proxies:
     headers:
       Host: ophelia.mom
     path: linkvws
-- name: 其他 071
-  type: vmess
-  network: tcp
-  server: 使用前记得更新订阅
-  port: 0
-  uuid: 6a3bcc08-9c77-4c02-844b-4a694c4f2fea
-  skip-cert-verify: true
-  alterId: 0
-  cipher: auto
-- name: 印度 001
-  type: vmess
-  network: ws
-  server: 202.78.162.5
-  port: 443
-  uuid: 2ff97c6d-8557-42a4-b43f-19c77c5959ea
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: irsoft.sytes.net
-    path: /
-- name: 美国 129
-  type: vmess
-  network: ws
-  server: www.darkroom.lol
-  port: 8080
-  uuid: 22826b44-5c1a-4b4b-dbaa-83a2e8bd95f0
-  skip-cert-verify: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: www.darkroom.lol
-    path: /
-- name: 其他 072
-  type: vmess
-  network: ws
-  server: server31.beheshtbaneh.com
-  port: 8880
-  uuid: 4154143c-bbba-47a4-9f79-c2ed087cbcc9
-  skip-cert-verify: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: server31.beheshtbaneh.com
-    path: /
-- name: 美国 130
-  type: vmess
-  network: ws
-  server: 104.21.82.183
-  port: 8880
-  uuid: 5a7021e0-26b4-45d6-b175-fe551601ca97
-  skip-cert-verify: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: server26.beheshtbaneh.com
-    path: /
-- name: 美国 131
-  type: vmess
-  network: ws
-  server: gov.uk
-  port: 443
-  uuid: 77848824-93b7-4b89-ffd0-e91afff406ce
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: zheshiscp.com
-    path: /77848824
-- name: 其他 073
-  type: vmess
-  network: ws
-  server: server32.beheshtbaneh.com
-  port: 8880
-  uuid: 044ba8ed-7285-472a-bc14-fb91dc6be4c9
-  skip-cert-verify: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: server32.beheshtbaneh.com
-    path: /
 proxy-groups:
 - name: PROXY
   type: select
@@ -3683,17 +3038,7 @@ proxy-groups:
   type: select
   proxies: &id001
   - 其他 001
-  - 美国 001
-  - 加拿大 001
   - 其他 002
-  - 波兰 001
-  - 美国 002
-  - 美国 003
-  - 美国 004
-  - 美国 005
-  - 美国 006
-  - 美国 007
-  - 美国 008
   - 其他 003
   - 其他 004
   - 其他 005
@@ -3702,47 +3047,50 @@ proxy-groups:
   - 其他 008
   - 其他 009
   - 其他 010
-  - 其他 011
-  - 其他 012
-  - 其他 013
-  - 其他 014
-  - 其他 015
-  - 其他 016
-  - 其他 017
-  - 其他 018
-  - 其他 019
-  - 其他 020
-  - 其他 021
-  - 其他 022
-  - 其他 023
-  - 其他 024
-  - 其他 025
-  - 其他 026
-  - 其他 027
-  - 其他 028
-  - 其他 029
-  - 其他 030
-  - 其他 031
-  - 其他 032
+  - 荷兰 001
+  - 德国 001
   - 澳大利亚 001
-  - 其他 033
-  - 其他 034
-  - 其他 035
-  - 其他 036
-  - 比利时 001
+  - 美国 001
+  - 美国 002
+  - 美国 003
+  - 瑞士 001
+  - 美国 004
+  - 瑞典 001
+  - 美国 005
+  - 英国 001
+  - 美国 006
+  - 美国 007
+  - 美国 008
   - 美国 009
-  - 其他 037
+  - 中国 001
   - 美国 010
   - 美国 011
+  - 德国 002
+  - 英国 002
   - 美国 012
+  - 伊朗 001
+  - 伊朗 002
+  - 伊朗 003
   - 美国 013
   - 美国 014
+  - 伊朗 004
+  - 伊朗 005
+  - 新西兰 001
+  - 伊朗 006
   - 美国 015
   - 美国 016
+  - 英国 003
   - 美国 017
   - 美国 018
+  - 其他 011
+  - 其他 012
   - 美国 019
+  - 其他 013
+  - 其他 014
   - 美国 020
+  - 加拿大 001
+  - 其他 015
+  - 波兰 001
   - 美国 021
   - 美国 022
   - 美国 023
@@ -3751,156 +3099,145 @@ proxy-groups:
   - 美国 026
   - 美国 027
   - 美国 028
+  - 以色列 001
   - 美国 029
   - 美国 030
   - 美国 031
   - 美国 032
   - 美国 033
-  - 比利时 002
   - 美国 034
-  - 加拿大 002
-  - 其他 038
-  - 其他 039
-  - 英国 001
-  - 日本 001
-  - 其他 040
+  - 马来西亚 001
   - 美国 035
-  - 其他 041
-  - 俄罗斯 001
+  - 伊朗 007
+  - 伊朗 008
   - 美国 036
-  - 其他 042
-  - 其他 043
   - 美国 037
   - 美国 038
-  - 其他 044
   - 美国 039
-  - 其他 045
   - 美国 040
-  - 其他 046
-  - 其他 047
-  - 其他 048
-  - 美国 041
-  - 美国 042
-  - 美国 043
-  - 其他 049
-  - 美国 044
-  - 美国 045
-  - 美国 046
-  - 美国 047
-  - 美国 048
-  - 英国 002
-  - 美国 049
-  - 美国 050
-  - 其他 050
-  - 其他 051
-  - 美国 051
-  - 其他 052
+  - 英国 004
   - 捷克 001
   - 乌克兰 001
   - 菲律宾 001
   - 乌兹别克斯坦 001
-  - 其他 053
+  - 其他 016
   - 科威特 001
   - 乌克兰 002
-  - 美国 052
-  - 其他 054
+  - 美国 041
+  - 其他 017
   - 哈萨克斯坦 001
-  - 加拿大 003
+  - 加拿大 002
   - 越南 001
-  - 其他 055
-  - 荷兰 001
+  - 其他 018
+  - 荷兰 002
+  - 美国 042
+  - 美国 043
+  - 加拿大 003
+  - 美国 044
+  - 美国 045
+  - 美国 046
+  - 韩国 001
+  - 美国 047
+  - 美国 048
+  - 美国 049
+  - 蒙古 001
+  - 加拿大 004
+  - 加拿大 005
+  - 美国 050
+  - 美国 051
+  - 美国 052
   - 美国 053
   - 美国 054
-  - 加拿大 004
   - 美国 055
   - 美国 056
   - 美国 057
-  - 韩国 001
   - 美国 058
   - 美国 059
   - 美国 060
-  - 蒙古 001
-  - 加拿大 005
   - 加拿大 006
+  - 瑞典 002
   - 美国 061
   - 美国 062
   - 美国 063
   - 美国 064
   - 美国 065
   - 美国 066
+  - 加拿大 007
+  - 中国 002
+  - 瑞典 003
   - 美国 067
   - 美国 068
   - 美国 069
+  - 加拿大 008
   - 美国 070
   - 美国 071
-  - 加拿大 007
-  - 瑞典 001
+  - 加拿大 009
   - 美国 072
+  - 瑞典 004
   - 美国 073
   - 美国 074
+  - 瑞典 005
   - 美国 075
   - 美国 076
   - 美国 077
-  - 加拿大 008
-  - 中国 001
-  - 瑞典 002
   - 美国 078
   - 美国 079
+  - 瑞典 006
   - 美国 080
-  - 加拿大 009
   - 美国 081
-  - 美国 082
   - 加拿大 010
+  - 美国 082
+  - 吉尔吉斯斯坦 001
+  - 其他 019
+  - 中国 003
   - 美国 083
-  - 瑞典 003
   - 美国 084
+  - 哈萨克斯坦 002
   - 美国 085
-  - 瑞典 004
+  - 荷兰 003
+  - 日本 001
   - 美国 086
   - 美国 087
-  - 美国 088
-  - 美国 089
-  - 美国 090
-  - 瑞典 005
-  - 美国 091
-  - 美国 092
-  - 加拿大 011
-  - 美国 093
-  - 吉尔吉斯斯坦 001
-  - 其他 056
-  - 中国 002
-  - 美国 094
-  - 美国 095
-  - 哈萨克斯坦 002
-  - 美国 096
-  - 荷兰 002
-  - 日本 002
-  - 美国 097
-  - 美国 098
   - 澳大利亚 002
   - 澳大利亚 003
   - 澳大利亚 004
-  - 加拿大 012
-  - 中国 003
+  - 加拿大 011
+  - 中国 004
+  - 日本 002
   - 日本 003
-  - 日本 004
   - 罗马尼亚 001
-  - 德国 001
+  - 德国 003
   - 新加坡 001
   - 新加坡 002
-  - 中国 004
   - 中国 005
-  - 其他 057
+  - 中国 006
+  - 其他 020
+  - 美国 088
+  - 美国 089
+  - 美国 090
+  - 美国 091
+  - 美国 092
+  - 美国 093
+  - 美国 094
+  - 美国 095
+  - 其他 021
+  - 其他 022
+  - 美国 096
+  - 美国 097
+  - 美国 098
   - 美国 099
   - 美国 100
   - 美国 101
   - 美国 102
   - 美国 103
+  - 其他 023
   - 美国 104
+  - 其他 024
+  - 其他 025
   - 美国 105
   - 美国 106
-  - 其他 058
-  - 其他 059
+  - 其他 026
+  - 其他 027
   - 美国 107
   - 美国 108
   - 美国 109
@@ -3908,35 +3245,19 @@ proxy-groups:
   - 美国 111
   - 美国 112
   - 美国 113
+  - 其他 028
+  - 其他 029
+  - 其他 030
   - 美国 114
-  - 其他 060
+  - 其他 031
   - 美国 115
-  - 其他 061
-  - 其他 062
   - 美国 116
+  - 其他 032
   - 美国 117
-  - 其他 063
-  - 其他 064
-  - 美国 118
-  - 美国 119
-  - 美国 120
-  - 美国 121
-  - 美国 122
-  - 美国 123
-  - 美国 124
-  - 其他 065
-  - 其他 066
-  - 其他 067
-  - 美国 125
-  - 其他 068
-  - 美国 126
-  - 美国 127
-  - 其他 069
-  - 美国 128
   - 巴西 001
   - 巴西 002
   - 巴西 003
-  - 其他 070
+  - 其他 033
   - 巴西 004
   - 巴西 005
   - 巴西 006
@@ -3944,13 +3265,6 @@ proxy-groups:
   - 巴西 008
   - 巴西 009
   - 巴西 010
-  - 其他 071
-  - 印度 001
-  - 美国 129
-  - 其他 072
-  - 美国 130
-  - 美国 131
-  - 其他 073
 - name: LOAD-BALANCE
   type: load-balance
   url: https://cp.cloudflare.com/generate_204
